@@ -1,0 +1,27 @@
+.patrocinadores {
+  background-color: #f8fff9;
+  padding: 40px auto;
+  width: 90%;
+  margin: 50px;
+}
+
+.patroci {
+  max-width: 90%;
+  display: block;
+  margin: 0 auto;
+  padding: 22px 0;
+}
+
+@media (max-width: 1000px) {
+  .patrocinadores {
+    padding: 40px auto;
+    margin: 20px;
+    margin-top: 40px;
+  }
+
+  .patroci {
+    max-width: 80%;
+    margin: 0 auto;
+    padding: 15px 0;
+  }
+}
